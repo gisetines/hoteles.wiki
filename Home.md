@@ -24,7 +24,7 @@ Las salas de acontecimientos son reconocidas por lo extensas y hermosas que son,
 Por otro lado cuenta exclusivamente con 2 restaurants, los que prometen hurtarse el espectáculo con la exquisita comida, está la Villarica y el Snack Bar Alberca, los que cuenta con menús exquisitos, que vas a poder saborear en todo instante.
 Sin duda alguna, el Best Western se transforma en entre los hoteles en boca del rio Veracruz con playa, con las mejores instalaciones y lugar, a fin de que puedas desestresarte en cualquier lugar.
 
-**Personal de Servicio **
+**Personal de Servicio**
 Aparte de sus extensas instalaciones, este increíble hotel, cuenta con personal enormemente calificado, el que te va a dar una experiencia imborrable en tu estancia.
 Desde una hogareña recepción, hasta el personal del parqueo, poseen como objetivo, satisfacer las necesidades del huésped por otra parte hacerlo sentir tal y como si estuviese en su hogar.
 
